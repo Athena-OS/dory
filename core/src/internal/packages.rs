@@ -19,6 +19,7 @@ pub const COMMON: &[&str] = &[
   "dosfstools",
   "firejail",
   "irqbalance",
+  "lld",
   "lvm2",
   "memtest86+",
   "most",
